@@ -17,7 +17,7 @@ export const SITE = {
       tiktok: "https://www.tiktok.com/@scoobynobeat",
       whatsapp: "https://wa.me/5573982260592",
     },
-    marquee_words: ["Original é Nóis", "Scooby", "Arrochafunk", "No Beat", "Joga Pro Cachorro", "Scooby no Beat"],
+    marquee_words: ["Scooby", "Original é Nóis", "Arrochafunk", "No Beat", "Joga Pro Cachorro", "Scooby no Beat"],
   },
   links: [
     { id: "l1", title: "Piercing no Peito", subtitle: "Lançamento • Ouça agora no Spotify", url: "https://open.spotify.com/intl-pt/artist/7A3PnERPZhRjBkdoWKzc7H?si=1BlRuXBvTvS1rJIcV2XwXw", image: "/capa_PiercingnoPeito.webp", icon: "spotify" },
