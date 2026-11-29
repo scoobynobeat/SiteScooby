@@ -7,10 +7,10 @@
     "handle": "@scoobynobeat",
     "tagline": "Joga pro Cachorro",
     "genre": "Arrochafunk / Arrochadeira / No Beat / Paredão / Funk",
-    "monthly_listeners": "116.5K",
+    "monthly_listeners": "120.5K",
     "spotify_artist_id": "7A3PnERPZhRjBkdoWKzc7H",
     "spotify_embed_url": "https://open.spotify.com/embed/artist/7A3PnERPZhRjBkdoWKzc7H?utm_source=generator&theme=0",
-    "avatar_src": "/artist.jpg",
+    "avatar_src": "/artist.webp",
     "fallback_avatar_src": "https://images.pexels.com/photos/743715/pexels-photo-743715.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
   },
   "design_exploration_probabilities": [
@@ -66,7 +66,7 @@
   "visual_enhancers": {
     "lenis_scroll": "Smooth momentum scrolling enabled globally via Lenis engine",
     "hero_reveal": "Masked line-by-line stagger entrance using Framer Motion",
-    "marquee": "Slow kinetic editorial ribbon drifting infinitely at bottom/mid section with taglines",
+    "marquee": "Infinite horizontal marquee ribbon displaying 'ORIGINAL É NÓIS', 'SCOOBY', 'ARROCHAFUNK', 'NO BEAT', 'JOGA PRO CACHORRO', and 'SCOOBY NO BEAT' with paw/beat separators",
     "glassmorphism": "backdrop-blur-xl bg-black/60 border border-white/10 hover:border-amber-400/40 shadow-2xl transition-all duration-300",
     "hero_card_3d": "Subtle interactive mouse-follow tilt or float effect on artist photo card",
     "favicon_mark": "Custom inline SVG icon mark with paw + beat wave motif ('Joga pro Cachorro')"
@@ -74,35 +74,27 @@
   "key_sections": [
     {
       "id": "header",
-      "description": "Sticky blurred header with SVG mark logo, 'JOGA PRO CACHORRO' live badge, and admin access button"
+      "description": "Sticky header with 'SCOOBY NO BEAT' brand mark, share action, and quick listen/booking access"
     },
     {
       "id": "hero",
-      "description": "Featured artist photo with gold ring glow, verified check mark, handle @scoobynobeat, monthly listeners counter, and quick social links row"
-    },
-    {
-      "id": "shows_cta",
-      "description": "WhatsApp show booking banner ('CONTRATE PARA SHOWS') with direct message trigger"
+      "description": "Official artist identity ('ARTISTA OFICIAL · JOGA PRO CACHORRO'), 'SCOOBY NO BEAT', '@scoobynobeat', verified badge, quick social icons, 'Ouvir agora' and 'Contato para Shows' CTAs, and artist photo with circular badge"
     },
     {
       "id": "link_cards",
-      "description": "List of editable high-impact visual image cards (Instagram, TikTok, YouTube, Store, Latest Single)"
+      "description": "Numbered official link cards ('01 Piercing no Peito', '02 Instagram', '03 TikTok', '04 YouTube', '05 Contrate para shows')"
     },
     {
       "id": "spotify_embed",
-      "description": "Embedded official Spotify artist player for immediate streaming"
+      "description": "Spotify section ('02 OUÇA AGORA - APERTA O PLAY') with 120,5 mil monthly listeners highlight and embedded top tracks player"
     },
     {
-      "id": "discography_strip",
-      "description": "Carousel/Grid of popular tracks ('Cheirinho de Perereca', 'Carro Bicho', 'Uma Hora Dessa', 'Pentão de Robocop', 'Mão no Joelhinho', 'Dia de Revoada')"
-    },
-    {
-      "id": "admin_panel",
-      "description": "Modal/Route at /admin with password authentication, CRUD manager for link cards, reordering, custom stats, and quick save"
+      "id": "shows_cta",
+      "description": "Booking section ('03 SHOWS & EVENTOS - SCOOBY NO SEU EVENTO') with direct WhatsApp contact button and footer"
     }
   ],
   "image_urls": {
-    "artist_primary": "/artist.jpg",
+    "artist_primary": "/artist.webp",
     "hero_background": "https://images.unsplash.com/photo-1618176581835-d60e9c2567b9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxjb25jZXJ0JTIwc3RhZ2UlMjBsaWdodHMlMjBuaWdodCUyMGNsdWIlMjBkaiUyMHBhcnR5JTIwc3BlYWtlciUyMG5lb258ZW58MHx8fGJsYWNrfDE3OTI3NjcyMTR8MA&ixlib=rb-4.1.0&q=85",
     "stage_lights": "https://images.pexels.com/photos/13872121/pexels-photo-13872121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "dj_console": "https://images.unsplash.com/photo-1618609377864-68609b857e90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxhdWRpbyUyMHNwZWFrZXIlMjBzdWJ3b29mZXIlMjBkaiUyMHN0dWRpbyUyMG5pZ2h0bGlmZSUyMGNsdWIlMjBjcm93ZHxlbnwwfHx8YmxhY2t8MTc5Mjc2NzIyMHww&ixlib=rb-4.1.0&q=85",
@@ -115,30 +107,4 @@
     "artist_avatar": "data-testid='artist-avatar-img'",
     "verified_badge": "data-testid='artist-verified-badge'",
     "artist_name": "data-testid='artist-name-title'",
-    "artist_handle": "data-testid='artist-handle-tag'",
-    "monthly_listeners": "data-testid='spotify-listeners-count'",
-    "social_link_spotify": "data-testid='social-link-spotify'",
-    "social_link_instagram": "data-testid='social-link-instagram'",
-    "social_link_youtube": "data-testid='social-link-youtube'",
-    "social_link_tiktok": "data-testid='social-link-tiktok'",
-    "social_link_whatsapp": "data-testid='social-link-whatsapp'",
-    "booking_cta_button": "data-testid='whatsapp-booking-cta-btn'",
-    "link_card": "data-testid='link-card-item'",
-    "spotify_embed_iframe": "data-testid='spotify-artist-embed'",
-    "track_card": "data-testid='track-release-card'",
-    "admin_modal": "data-testid='admin-panel-modal'",
-    "admin_password_input": "data-testid='admin-password-input'",
-    "admin_login_submit": "data-testid='admin-login-btn'",
-    "admin_add_link_btn": "data-testid='admin-add-link-btn'",
-    "admin_save_btn": "data-testid='admin-save-links-btn'"
-  },
-  "instructions_to_main_agent": [
-    "Use pure JavaScript/React (.js/.jsx) - DO NOT add TypeScript types or interfaces.",
-    "Implement Lenis smooth scrolling for high-end momentum feel.",
-    "Ensure dark mode by default with rich obsidian background (#0A0A0D) and gold/emerald highlights.",
-    "Include full CRUD for link-in-bio cards with local storage fallback so changes in /admin persist immediately.",
-    "Use Sonner for user notifications (e.g., link copied, admin login success, link saved).",
-    "Ensure all data-testid attributes listed in testing_attributes are present on interactive elements.",
-    "Ensure responsive layout optimization for mobile viewports while looking cinematic on desktop."
-  ]
-}
+    "artist_handle": "
