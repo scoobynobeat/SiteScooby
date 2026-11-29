@@ -69,12 +69,12 @@
     "marquee": "Slow kinetic editorial ribbon drifting infinitely at bottom/mid section with taglines",
     "glassmorphism": "backdrop-blur-xl bg-black/60 border border-white/10 hover:border-amber-400/40 shadow-2xl transition-all duration-300",
     "hero_card_3d": "Subtle interactive mouse-follow tilt or float effect on artist photo card",
-    "favicon_mark": "Custom inline SVG icon mark with paw + beat wave motif ('Cachorro na Voz')"
+    "favicon_mark": "Custom inline SVG icon mark with paw + beat wave motif ('Joga pro Cachorro')"
   },
   "key_sections": [
     {
       "id": "header",
-      "description": "Sticky blurred header with SVG mark logo, 'CACHORRO NA VOZ' live badge, and admin access button"
+      "description": "Sticky blurred header with SVG mark logo, 'JOGA PRO CACHORRO' live badge, and admin access button"
     },
     {
       "id": "hero",
