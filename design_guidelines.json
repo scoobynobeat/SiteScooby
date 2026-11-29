@@ -107,4 +107,30 @@
     "artist_avatar": "data-testid='artist-avatar-img'",
     "verified_badge": "data-testid='artist-verified-badge'",
     "artist_name": "data-testid='artist-name-title'",
-    "artist_handle": "
+    "artist_handle": "data-testid='artist-handle-tag'",
+    "monthly_listeners": "data-testid='spotify-listeners-count'",
+    "social_link_spotify": "data-testid='social-link-spotify'",
+    "social_link_instagram": "data-testid='social-link-instagram'",
+    "social_link_youtube": "data-testid='social-link-youtube'",
+    "social_link_tiktok": "data-testid='social-link-tiktok'",
+    "social_link_whatsapp": "data-testid='social-link-whatsapp'",
+    "booking_cta_button": "data-testid='whatsapp-booking-cta-btn'",
+    "link_card": "data-testid='link-card-item'",
+    "spotify_embed_iframe": "data-testid='spotify-artist-embed'",
+    "track_card": "data-testid='track-release-card'",
+    "admin_modal": "data-testid='admin-panel-modal'",
+    "admin_password_input": "data-testid='admin-password-input'",
+    "admin_login_submit": "data-testid='admin-login-btn'",
+    "admin_add_link_btn": "data-testid='admin-add-link-btn'",
+    "admin_save_btn": "data-testid='admin-save-links-btn'"
+  },
+  "instructions_to_main_agent": [
+    "Use pure JavaScript/React (.js/.jsx) - DO NOT add TypeScript types or interfaces.",
+    "Implement Lenis smooth scrolling for high-end momentum feel.",
+    "Ensure dark mode by default with rich obsidian background (#0A0A0D) and gold/emerald highlights.",
+    "Include full CRUD for link-in-bio cards with local storage fallback so changes in /admin persist immediately.",
+    "Use Sonner for user notifications (e.g., link copied, admin login success, link saved).",
+    "Ensure all data-testid attributes listed in testing_attributes are present on interactive elements.",
+    "Ensure responsive layout optimization for mobile viewports while looking cinematic on desktop."
+  ]
+}
