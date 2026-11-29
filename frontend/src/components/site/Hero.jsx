@@ -37,7 +37,7 @@ export const Hero = ({ profile }) => {
           </MaskLine>
           <span className="sr-only">
             {" "}
-            Artista de Arrochafunk · Joga pro Cachorro
+            — Artista de Arrochafunk · Joga pro Cachorro
           </span>
         </h1>
         <motion.div
