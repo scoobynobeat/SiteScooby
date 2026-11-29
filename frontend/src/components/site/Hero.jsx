@@ -27,7 +27,7 @@ export const Hero = ({ profile }) => {
           <span className="h-2 w-2 animate-pulse rounded-full bg-[#1DB954]" />
           Artista oficial · {profile?.tagline}
         </motion.div>
-        <h1
+        <div
           data-testid="artist-name-title"
           className="font-display text-[22vw] uppercase leading-[0.86] sm:text-[8.5rem] lg:text-[9.5rem]"
         >
@@ -39,7 +39,7 @@ export const Hero = ({ profile }) => {
             {" "}
             — Artista de Arrochafunk · Joga pro Cachorro
           </span>
-        </h1>
+        </div>
         <motion.div
           {...fade(0.9)}
           className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3"
