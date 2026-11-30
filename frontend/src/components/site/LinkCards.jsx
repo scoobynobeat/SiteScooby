@@ -9,7 +9,7 @@ const spanFor = (i, total) => {
 };
 
 const Card = ({ link, i, total }) => {
-  const showIcon = Boolean(link.icon) && link.title !== "Piercing no Peito";
+  const showIcon = Boolean(link.icon) && link.id !== "l1";
 
   return (
     <motion.a
