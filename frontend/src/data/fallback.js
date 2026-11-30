@@ -20,7 +20,7 @@ export const SITE = {
     marquee_words: ["Arrochafunk", "Original é Nóis", "Scooby", "No Beat", "Joga Pro Cachorro", "Scooby no Beat"],
   },
   links: [
-    { id: "l1", title: "Cachorro na Voz", subtitle: "Lançamento • Ouça agora no Sua Música", url: "https://suamusica.com.br/CachorroNaVoz", image: "/capa_CachorroNaVoz.webp", icon: "" },
+    { id: "l1", title: "EP. Cachorro na Voz", subtitle: "Lançamento • Ouça agora no Sua Música", url: "https://suamusica.com.br/CachorroNaVoz", image: "/capa_CachorroNaVoz.webp", icon: "" },
     { id: "l2", title: "Instagram", subtitle: "Bastidores, shows e novidades", url: "https://www.instagram.com/scoobynobeat", image: "/artist.webp", icon: "instagram" },
     { id: "l3", title: "TikTok", subtitle: "As Trends do Paredão", url: "https://www.tiktok.com/@scoobynobeat", image: "/link_tiktok.webp", icon: "tiktok" },
     { id: "l4", title: "YouTube", subtitle: "Clipes e Visualizers", url: "https://www.youtube.com/@scoobynobeat", image: "/link_youtube.webp", icon: "youtube" },
