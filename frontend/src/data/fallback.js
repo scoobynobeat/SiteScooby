@@ -20,7 +20,7 @@ export const SITE = {
     marquee_words: ["Arrochafunk", "Original é Nóis", "Scooby", "No Beat", "Joga Pro Cachorro", "Scooby no Beat"],
   },
   links: [
-    { id: "l1", title: "Piercing no Peito", subtitle: "Lançamento • Ouça agora no Spotify", url: "https://open.spotify.com/playlist/0N7SpfUdf8o7MBlXkCmSDL?si=b676999f84bf4fe5", image: "/capa_PiercingnoPeito.webp", icon: "" },
+    { id: "l1", title: "Piercing no Peito", subtitle: "Lançamento • Ouça agora no Spotify", url: "https://open.spotify.com/playlist/0N7SpfUdf8o7MBlXkCmSDL?si=b676999f84bf4fe5", image: "/capa_PiercingnoPeito.webp", icon: "spotify" },
     { id: "l2", title: "Instagram", subtitle: "Bastidores, shows e novidades", url: "https://www.instagram.com/scoobynobeat", image: "/artist.webp", icon: "instagram" },
     { id: "l3", title: "TikTok", subtitle: "As Trends do Paredão", url: "https://www.tiktok.com/@scoobynobeat", image: "/link_tiktok.webp", icon: "tiktok" },
     { id: "l4", title: "YouTube", subtitle: "Clipes e Visualizers", url: "https://www.youtube.com/@scoobynobeat", image: "/link_youtube.webp", icon: "youtube" },
