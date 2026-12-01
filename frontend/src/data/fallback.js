@@ -32,7 +32,7 @@ export const SITE = {
       title: "EP. Cachorro na Voz",
       subtitle: "Lançamento • Ouça agora no Sua Música",
       url: "https://suamusica.com.br/CachorroNaVoz",
-      image: "/capa_CachorroNaVoz.mp4",
+      image: "/capa_CachorroNaVoz.webp",
       icon: "",
     },
     {
