@@ -22,7 +22,7 @@ export const SITE = {
   links: [
     { id: "l1", title: "EP. Cachorro na Voz", subtitle: "Lançamento • Ouça agora no Sua Música", url: "https://suamusica.com.br/CachorroNaVoz", image: "/capa_CachorroNaVoz.webp", icon: "" },
     { id: "l2", title: "Instagram", subtitle: "Bastidores, shows e novidades", url: "https://www.instagram.com/scoobynobeat", image: "/artist.webp", icon: "instagram" },
-    { id: "l3", title: "TikTok", subtitle: "As Trends do Paredão", url: "https://www.tiktok.com/@scoobynobeat", image: "/link_tiktok.webp", icon: "tiktok" },
+    { id: "l3", title: "TikTok", subtitle: "As Trends do Beat", url: "https://www.tiktok.com/@scoobynobeat", image: "/link_tiktok.webp", icon: "tiktok" },
     { id: "l4", title: "YouTube", subtitle: "Clipes e Visualizers", url: "https://www.youtube.com/@scoobynobeat", image: "/link_youtube.webp", icon: "youtube" },
     { id: "l5", title: "Contrate para shows", subtitle: "Fale direto no WhatsApp", url: "https://wa.me/5573982260592?text=Ol%C3%A1%20Barreto!%20Quero%20contratar%20um%20show%20de%20Scooby%20no%20Beat.", image: "/link_whatsapp.webp", icon: "whatsapp" },
   ],
