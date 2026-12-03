@@ -18,10 +18,10 @@ export const SITE = {
       whatsapp: "https://wa.me/5573982260592",
     },
     marquee_words: [
-      "Arrochafunk",
+      "No Beat",
       "Original é Nóis",
       "Scooby",
-      "No Beat",
+      "Arrochafunk",
       "Joga Pro Cachorro",
       "Scooby no Beat",
     ],
